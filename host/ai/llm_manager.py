@@ -23,8 +23,8 @@ class LLMManager:
             return VertexAgent(context=context, model_name=model)
             
         elif provider == "ollama":
-            model = model or os.getenv("AI_MODEL", "llama3.1")
-            url = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434/v1")
+            model = model or os.getenv("AI_MODEL", "stable")
+            url = os.getenv("OLLAMA_BASE_URL", "http://100.115.116.23:4000/v1")
             # Request the 32k context window here
             ollama_config = {"num_ctx": 32768}
 
